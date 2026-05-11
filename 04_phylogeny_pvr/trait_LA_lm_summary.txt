@@ -1,0 +1,30 @@
+
+Call:
+stats::lm(formula = trait ~ ., data = model_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-17.0186  -6.2304  -0.9229   6.5496  22.9911 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)   
+(Intercept) -8.918e+04  4.223e+04  -2.112  0.04070 * 
+MAT         -3.054e+00  1.684e+00  -1.814  0.07690 . 
+MAP          2.904e-02  2.918e-02   0.995  0.32538   
+pH           3.617e-01  2.413e+00   0.150  0.88155   
+TN           6.514e-01  1.932e+00   0.337  0.73766   
+TP          -1.998e+00  8.670e+00  -0.230  0.81887   
+Clay         8.936e+02  4.223e+02   2.116  0.04032 * 
+Silt         8.916e+02  4.223e+02   2.111  0.04073 * 
+Sand         8.917e+02  4.223e+02   2.111  0.04073 * 
+PVR1        -2.888e+01  1.203e+01  -2.400  0.02093 * 
+PVR15       -3.402e+01  1.094e+01  -3.110  0.00336 **
+PVR17        2.033e+01  1.148e+01   1.772  0.08373 . 
+PVR18       -3.144e+01  1.111e+01  -2.830  0.00711 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 10.25 on 42 degrees of freedom
+Multiple R-squared:  0.6312,	Adjusted R-squared:  0.5258 
+F-statistic:  5.99 on 12 and 42 DF,  p-value: 6.045e-06
+

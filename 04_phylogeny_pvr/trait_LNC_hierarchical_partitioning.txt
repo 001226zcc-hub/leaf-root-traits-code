@@ -1,0 +1,17 @@
+$Total.R2
+[1] 0.2687524
+
+$hierarchical.partitioning
+           Unique Average.share Individual I.perc(%)
+climate   -0.0060        0.0065     0.0005      0.19
+soil      -0.0646        0.0095    -0.0551    -20.51
+phylogeny  0.3232        0.0001     0.3233    120.32
+
+$variables
+[1] "climate"   "soil"      "phylogeny"
+
+$type
+[1] "hierarchical.partitioning"
+
+attr(,"class")
+[1] "glmmhp"

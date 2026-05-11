@@ -1,0 +1,9 @@
+Trait,test,statistic,p_value,p_label
+ADF,Mann-Whitney U test on log10-transformed data,105831.5,9.162375546040322e-42,***
+LA,Mann-Whitney U test on log10-transformed data,33426,1.053892931307886e-24,***
+LDMC,Mann-Whitney U test on log10-transformed data,122583,7.123114504819877e-81,***
+LNC,Student's t-test on log10-transformed data,-8.792633290563819,1.2542505058508576e-16,***
+LPC,Mann-Whitney U test on log10-transformed data,39561,1.6555039294478983e-16,***
+SLA,Mann-Whitney U test on log10-transformed data,60146.5,0.1394774100161609,ns
+TPh,Mann-Whitney U test on log10-transformed data,44079,1.3857806537586618e-11,***
+Tan,Mann-Whitney U test on log10-transformed data,45350,2.2740801153625485e-10,***

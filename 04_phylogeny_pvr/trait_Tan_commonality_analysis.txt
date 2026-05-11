@@ -1,0 +1,22 @@
+$Total.R2
+[1] 0.3611996
+
+$commonality.analysis
+                                       Fractions   % Total
+Unique to climate                         0.0081      2.25
+Unique to soil                            0.3262     90.31
+Unique to phylogeny                       0.0603     16.69
+Common to climate, and soil              -0.0424    -11.74
+Common to climate, and phylogeny         -0.0093     -2.58
+Common to soil, and phylogeny             0.0062      1.71
+Common to climate, soil, and phylogeny    0.0121      3.36
+Total                                     0.3612    100.00
+
+$variables
+[1] "climate"   "soil"      "phylogeny"
+
+$type
+[1] "commonality.analysis"
+
+attr(,"class")
+[1] "glmmhp"

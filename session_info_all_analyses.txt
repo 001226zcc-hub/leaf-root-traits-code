@@ -1,0 +1,35 @@
+R version 4.3.3 (2024-02-29 ucrt)
+Platform: x86_64-w64-mingw32/x64 (64-bit)
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8  LC_CTYPE=Chinese (Simplified)_China.utf8    LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                                LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] grid      stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] VennDiagram_1.7.3   futile.logger_1.4.3 glmm.hp_0.1-7       vegan_2.6-10        lattice_0.22-5      permute_0.9-7       MuMIn_1.48.4       
+ [8] PVR_0.3             V.PhyloMaker_0.1.0  plantlist_0.8.0     ape_5.8-1           showtext_0.9-7      showtextdb_3.0      sysfonts_0.8.9     
+[15] ggrepel_0.9.6       factoextra_1.0.7    patchwork_1.3.0     car_3.1-3           carData_3.0-5       ggpubr_0.6.0        gghalves_0.1.4     
+[22] lubridate_1.9.4     forcats_1.0.0       stringr_1.5.1       purrr_1.0.2         readr_2.1.5         tibble_3.2.1        tidyverse_2.0.0    
+[29] ggh4x_0.3.1         tidyr_1.3.1         dplyr_1.1.4         rlang_1.1.5         GGally_2.2.1        ggplot2_4.0.2       smatr_3.4-8        
+
+loaded via a namespace (and not attached):
+ [1] ade4_1.7-22          tidyselect_1.2.1     farver_2.1.2         S7_0.2.0             digest_0.6.37        timechange_0.3.0     lifecycle_1.0.4     
+ [8] cluster_2.1.6        magrittr_2.0.3       compiler_4.3.3       tools_4.3.3          geometry_0.5.2       ggsignif_0.6.4       lambda.r_1.2.4      
+[15] labeling_0.4.3       bit_4.5.0.1          sp_2.2-0             plyr_1.8.9           RColorBrewer_1.1-3   abind_1.4-8          withr_3.0.2         
+[22] numDeriv_2016.8-1.1  stats4_4.3.3         scales_1.4.0         MASS_7.3-60.0.1      dichromat_2.0-0.1    cli_3.6.2            crayon_1.5.3        
+[29] ragg_1.3.3           reformulas_0.4.0     generics_0.1.3       rstudioapi_0.17.1    tzdb_0.4.0           magic_1.6-1          minqa_1.2.8         
+[36] splines_4.3.3        parallel_4.3.3       formatR_1.14         vctrs_0.6.5          boot_1.3-31          Matrix_1.6-5         hms_1.1.3           
+[43] bit64_4.6.0-1        rstatix_0.7.2        Formula_1.2-5        systemfonts_1.2.1    splancs_2.01-45      glue_1.7.0           nloptr_2.1.1        
+[50] ggstats_0.8.0        stringi_1.8.4        gtable_0.3.6         lme4_1.1-36          lmerTest_3.1-3       pillar_1.10.1        R6_2.6.1            
+[57] textshaping_1.0.0    Rdpack_2.6.2         vroom_1.6.5          futile.options_1.0.1 rbibutils_2.3        backports_1.5.0      FD_1.0-12.3         
+[64] broom_1.0.7          Rcpp_1.0.13-1        nlme_3.1-166         mgcv_1.9-1           pkgconfig_2.0.3     
